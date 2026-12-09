@@ -1,0 +1,212 @@
+.gestion__herramientas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.gestion__buscar {
+  flex: 1 1 320px;
+}
+
+.gestion__select {
+  flex: 0 1 220px;
+  min-width: 180px;
+}
+
+.gestion__resumen {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.gestion__vivo {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.gestion__vivo::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.gestion__error {
+  border-radius: 14px !important;
+}
+
+.gestion__vacio-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 14px 28px;
+}
+
+/* Tabla de escritorio */
+.gestion__tabla {
+  border-radius: var(--radius-tile);
+  background: #fff;
+  box-shadow: 0 0 0 1px var(--hairline);
+  overflow: hidden;
+}
+
+.gestion__tabla .MuiTableCell-root {
+  border-bottom-color: #e8e8ed;
+  font-family: inherit;
+  font-size: 15px;
+  padding: 16px 20px;
+  vertical-align: top;
+}
+
+.gestion__tabla .MuiTableCell-head {
+  padding-top: 14px;
+  padding-bottom: 14px;
+  background: var(--surface);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.gestion__tabla .MuiTableRow-root:last-child .MuiTableCell-body {
+  border-bottom: 0;
+}
+
+.gestion__tabla .MuiTableBody-root .MuiTableRow-root {
+  transition: background-color 200ms;
+}
+
+.gestion__tabla .MuiTableBody-root .MuiTableRow-root:hover {
+  background: #fafafc;
+}
+
+.gestion__nombre {
+  display: block;
+  font-weight: 500;
+}
+
+.gestion__taller {
+  display: block;
+}
+
+.gestion__secundario {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.gestion__numero,
+.gestion__fecha {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.gestion__fecha {
+  color: var(--ink-2);
+}
+
+.gestion__acciones {
+  display: inline-flex;
+  gap: 2px;
+  margin: -8px -10px -8px 0;
+}
+
+.gestion__acciones .MuiIconButton-root {
+  color: var(--ink-2);
+}
+
+.gestion__acciones .MuiIconButton-root:hover {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.gestion__acciones .gestion__eliminar:hover {
+  color: var(--danger);
+  background: #fbeceb;
+}
+
+.is-nueva {
+  animation: fila-nueva 2400ms var(--ease-out);
+}
+
+.is-editando,
+.gestion__tabla .MuiTableBody-root .MuiTableRow-root.is-editando {
+  background: var(--accent-soft);
+}
+
+@keyframes fila-nueva {
+  0% {
+    background-color: #c9ead9;
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+/* Lista móvil */
+.gestion__lista {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.gestion__item,
+.gestion__esqueleto {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px 18px 18px 20px;
+  border-radius: 18px;
+  background: var(--surface);
+}
+
+.gestion__esqueleto {
+  display: grid;
+  gap: 2px;
+  background: transparent;
+  box-shadow: 0 0 0 1px var(--hairline);
+}
+
+.gestion__item .gestion__taller {
+  margin-top: 10px;
+  font-size: 15px;
+}
+
+.gestion__item .gestion__acciones {
+  margin: -6px -6px 0 0;
+}
+
+/* Diálogo */
+.gestion__dialogo-titulo {
+  font-family: inherit !important;
+  font-size: 22px !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.025em !important;
+  padding-top: 24px !important;
+}
+
+.gestion__dialogo-acciones {
+  padding: 8px 20px 20px !important;
+}
+
+.gestion__deshacer {
+  color: #4fd1a1 !important;
+  font-weight: 600 !important;
+}
+
+@media (max-width: 600px) {
+  .gestion__select {
+    flex: 1 1 140px;
+    min-width: 0;
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-09T00:00:00Z",
+  "title": "Design System: Bienestar U",
+  "sources": ["src/App.css", "src/theme.js", "src/Components/*/*.css", "src/utils/iconos.jsx"],
+  "extensions": {
+    "colorMeta": {
+      "accent": { "role": "primary", "displayName": "Forest Green", "canonical": "#0a6b4c", "tonalRamp": ["#022a1d", "#05402c", "#08573e", "#0a6b4c", "#3d8c70", "#7fb8a2", "#bfe3d3", "#e3f1eb"] },
+      "accent-strong": { "role": "primary", "displayName": "Deep Forest", "canonical": "#08573e", "tonalRamp": ["#022a1d", "#05402c", "#08573e", "#0a6b4c", "#3d8c70", "#7fb8a2", "#bfe3d3", "#e3f1eb"] },
+      "accent-soft": { "role": "primary", "displayName": "Mint Wash", "canonical": "#e3f1eb", "tonalRamp": ["#022a1d", "#05402c", "#08573e", "#0a6b4c", "#3d8c70", "#7fb8a2", "#c9ead9", "#e3f1eb"] },
+      "accent-on-dark": { "role": "primary", "displayName": "Bright Mint", "canonical": "#4fd1a1", "tonalRamp": ["#0b2a1f", "#14513b", "#1f7a59", "#2fa57a", "#4fd1a1", "#82dfbc", "#b6ecd7", "#e4f8f0"] },
+      "bg": { "role": "neutral", "displayName": "Cool Paper", "canonical": "#fbfbfd", "tonalRamp": ["#1d1d1f", "#424245", "#6e6e73", "#a1a1a6", "#d2d2d7", "#ebebef", "#f5f5f7", "#fbfbfd"] },
+      "surface": { "role": "neutral", "displayName": "Tile Grey", "canonical": "#f5f5f7", "tonalRamp": ["#1d1d1f", "#424245", "#6e6e73", "#a1a1a6", "#d2d2d7", "#ebebef", "#f5f5f7", "#fbfbfd"] },
+      "surface-2": { "role": "neutral", "displayName": "Pressed Grey", "canonical": "#ebebef", "tonalRamp": ["#1d1d1f", "#424245", "#6e6e73", "#a1a1a6", "#d2d2d7", "#ebebef", "#f5f5f7", "#fbfbfd"] },
+      "paper": { "role": "neutral", "displayName": "White", "canonical": "#ffffff", "tonalRamp": ["#1d1d1f", "#424245", "#6e6e73", "#a1a1a6", "#d2d2d7", "#ebebef", "#f5f5f7", "#ffffff"] },
+      "ink": { "role": "neutral", "displayName": "Graphite", "canonical": "#1d1d1f", "tonalRamp": ["#1d1d1f", "#424245", "#6e6e73", "#86868b", "#a1a1a6", "#d2d2d7", "#ebebef", "#f5f5f7"] },
+      "ink-2": { "role": "neutral", "displayName": "Soft Graphite", "canonical": "#424245", "tonalRamp": ["#1d1d1f", "#424245", "#6e6e73", "#86868b", "#a1a1a6", "#d2d2d7", "#ebebef", "#f5f5f7"] },
+      "muted": { "role": "neutral", "displayName": "Quiet Grey", "canonical": "#6e6e73", "tonalRamp": ["#1d1d1f", "#424245", "#6e6e73", "#86868b", "#a1a1a6", "#d2d2d7", "#ebebef", "#f5f5f7"] },
+      "muted-on-dark": { "role": "neutral", "displayName": "Muted on Dark", "canonical": "#a1a1a6", "tonalRamp": ["#1d1d1f", "#424245", "#6e6e73", "#86868b", "#a1a1a6", "#d2d2d7", "#ebebef", "#f5f5f7"] },
+      "hairline": { "role": "neutral", "displayName": "Hairline", "canonical": "#d2d2d7", "tonalRamp": ["#1d1d1f", "#424245", "#6e6e73", "#86868b", "#a1a1a6", "#d2d2d7", "#e8e8ed", "#f5f5f7"] },
+      "danger": { "role": "error", "displayName": "Alert Red", "canonical": "#b3261e", "tonalRamp": ["#410e0b", "#601410", "#8c1d18", "#b3261e", "#dc362e", "#e46962", "#f2b8b5", "#fbeceb"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero headline only; words settle from a blur in a 120ms stagger." },
+      "headline": { "displayName": "Headline", "purpose": "Two-tone section titles: noun in ink, benefit in muted." },
+      "title": { "displayName": "Title", "purpose": "Workshop names on tiles, dark summary tile, detail sheet, confirmation (28px on mobile)." },
+      "lede": { "displayName": "Lede", "purpose": "Hero subline, max 34ch, Soft Graphite." },
+      "body": { "displayName": "Body", "purpose": "Default text and button labels." },
+      "body-small": { "displayName": "Body small", "purpose": "Schedules, table cells, detail rows." },
+      "label": { "displayName": "Label", "purpose": "Table headers, helper notes, counts; sentence case." }
+    },
+    "shadows": [
+      { "name": "lift", "value": "0 2px 6px rgba(29, 29, 31, 0.04), 0 14px 32px -12px rgba(29, 29, 31, 0.18)", "purpose": "Tile hover (with -4px translate) and selected tile." },
+      { "name": "hairline-ring", "value": "0 0 0 1px #d2d2d7", "purpose": "Resting edge of white panels, the table, skeleton items." },
+      { "name": "selection-ring", "value": "0 0 0 2px #0a6b4c, 0 2px 6px rgba(29, 29, 31, 0.04), 0 14px 32px -12px rgba(29, 29, 31, 0.18)", "purpose": "The tile currently chosen in the form." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "All entrances, hovers and state changes." },
+      { "name": "headline-settle", "value": "1100ms ease-out; from opacity 0, translateY(0.25em) scale(0.98), blur(12px); 120ms stagger per word", "purpose": "Hero headline entrance." },
+      { "name": "tile-enter", "value": "700ms ease-out; from opacity 0, translateY(18px) scale(0.985); 70ms stagger capped at 8", "purpose": "Catalogue tiles." },
+      { "name": "day-light", "value": "520ms ease-out; from scale(0.7) opacity 0.2; 40ms stagger + 200ms", "purpose": "Active days in the week strip." },
+      { "name": "content-swap", "value": "600ms ease-out; from opacity 0, translateY(8px), blur(6px)", "purpose": "Dark summary content, edit notice (400ms), confirmation." },
+      { "name": "tile-hover", "value": "420ms ease-out on transform and box-shadow", "purpose": "Tile lift." },
+      { "name": "press", "value": "scale(0.97), 160ms ease-out", "purpose": "Button active state." },
+      { "name": "row-new", "value": "2400ms ease-out, #c9ead9 to transparent", "purpose": "Newly created registration row." },
+      { "name": "reduced-motion", "value": "animation/transition duration 0.01ms", "purpose": "prefers-reduced-motion collapses everything to instant." }
+    ],
+    "breakpoints": [
+      { "name": "xs", "value": "480px" },
+      { "name": "sm", "value": "600px" },
+      { "name": "nav", "value": "760px" },
+      { "name": "md", "value": "860px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one green pill per action group.",
+      "html": "<button class=\"ds-btn-primary\">Inscribirme</button>",
+      "css": ".ds-btn-primary { font-family: var(--font); background: var(--accent); color: #fff; border: 0; border-radius: 980px; min-height: 44px; padding: 0 22px; font-size: 17px; font-weight: 500; letter-spacing: -0.01em; cursor: pointer; transition: background-color 200ms, transform 160ms cubic-bezier(0.16,1,0.3,1); } .ds-btn-primary:hover { background: var(--accent-strong); } .ds-btn-primary:active { transform: scale(0.97); } .ds-btn-primary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }"
+    },
+    {
+      "name": "Outlined Button",
+      "kind": "button",
+      "refersTo": "button-outlined",
+      "description": "Secondary pill; also marks the already-selected tile.",
+      "html": "<button class=\"ds-btn-outlined\">Limpiar filtros</button>",
+      "css": ".ds-btn-outlined { font-family: var(--font); background: transparent; color: var(--accent); border: 1px solid var(--hairline); border-radius: 980px; min-height: 44px; padding: 0 22px; font-size: 17px; font-weight: 500; letter-spacing: -0.01em; cursor: pointer; transition: background-color 200ms, transform 160ms cubic-bezier(0.16,1,0.3,1); } .ds-btn-outlined:hover { background: rgba(10,107,76,0.04); border-color: var(--accent); } .ds-btn-outlined:active { transform: scale(0.97); } .ds-btn-outlined:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }"
+    },
+    {
+      "name": "Arrow Link",
+      "kind": "custom",
+      "refersTo": "arrow-link",
+      "description": "Green text link with a trailing chevron that slides on hover; companion to every primary button.",
+      "html": "<a class=\"ds-enlace-flecha\" href=\"#\">Ver talleres</a>",
+      "css": ".ds-enlace-flecha { display: inline-flex; align-items: center; gap: 2px; font-family: var(--font); font-size: 17px; color: var(--accent); text-decoration: none; text-underline-offset: 0.2em; } .ds-enlace-flecha::after { content: '\\203A'; font-size: 1.15em; line-height: 1; transition: transform 220ms cubic-bezier(0.16,1,0.3,1); } .ds-enlace-flecha:hover { text-decoration: underline; } .ds-enlace-flecha:hover::after { transform: translateX(3px); } .ds-enlace-flecha:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }"
+    },
+    {
+      "name": "Filter Chips",
+      "kind": "chip",
+      "refersTo": "chip-filter",
+      "description": "Single-select pill filters; selected is filled green.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip is-on\">Todas</button><button class=\"ds-chip\">Mañana</button><button class=\"ds-chip\">Tarde</button></div>",
+      "css": ".ds-chips { display: flex; gap: 8px; flex-wrap: wrap; } .ds-chip { font-family: var(--font); height: 32px; padding: 0 12px; border-radius: 980px; border: 1px solid #c4c4c9; background: transparent; color: var(--ink); font-size: 14px; font-weight: 500; cursor: pointer; transition: background-color 180ms; } .ds-chip:hover { background: var(--surface); } .ds-chip.is-on { background: var(--accent); border-color: var(--accent); color: #fff; } .ds-chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "White outlined field, 12px corners, hairline that darkens on hover and turns green on focus.",
+      "html": "<label class=\"ds-campo\"><span>Nombre completo</span><input placeholder=\"Nombre completo\"></label>",
+      "css": ".ds-campo { display: grid; gap: 6px; font-family: var(--font); font-size: 13px; color: var(--muted); } .ds-campo input { font: inherit; font-size: 17px; color: var(--ink); background: #fff; border: 1px solid var(--hairline); border-radius: 12px; padding: 14px 14px; caret-color: var(--accent); outline: none; transition: border-color 180ms, box-shadow 180ms; } .ds-campo input:hover { border-color: #86868b; } .ds-campo input:focus-visible { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Sticky 52px bar with brand, centred pill links and a small primary pill.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav__marca\" href=\"#\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><rect width=\"24\" height=\"24\" rx=\"6\" fill=\"#0a6b4c\"/><path d=\"M8 6.5v6.5a4 4 0 0 0 8 0V6.5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>Bienestar U</a><ul><li><a class=\"is-activo\" href=\"#\">Talleres</a></li><li><a href=\"#\">Inscripción</a></li><li><a href=\"#\">Inscripciones</a></li></ul><button class=\"ds-nav__cta\">Inscribirme</button></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: 24px; height: 52px; padding: 0 22px; background: rgba(251,251,253,0.94); border-bottom: 1px solid var(--hairline); font-family: var(--font); } .ds-nav__marca { display: inline-flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 600; letter-spacing: -0.02em; color: var(--ink); text-decoration: none; } .ds-nav ul { list-style: none; display: flex; gap: 4px; margin: 0 auto; padding: 0; } .ds-nav ul a { display: block; padding: 6px 14px; border-radius: 980px; font-size: 14px; color: var(--ink-2); text-decoration: none; transition: color 180ms, background-color 180ms; } .ds-nav ul a:hover { color: var(--ink); background: var(--surface); } .ds-nav ul a.is-activo { color: var(--ink); background: var(--surface-2); } .ds-nav ul a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; } .ds-nav__cta { font: inherit; font-size: 15px; font-weight: 500; min-height: 34px; padding: 0 16px; border: 0; border-radius: 980px; background: var(--accent); color: #fff; cursor: pointer; } .ds-nav__cta:hover { background: var(--accent-strong); }"
+    },
+    {
+      "name": "Workshop Tile",
+      "kind": "card",
+      "refersTo": "tile",
+      "description": "Flat grey product tile: week strip, title, instructor, schedule, actions; lifts white on hover.",
+      "html": "<article class=\"ds-mosaico\"><ul class=\"ds-semana\"><li class=\"is-activo\">L</li><li>M</li><li class=\"is-activo\">X</li><li>J</li><li>V</li><li>S</li><li>D</li></ul><h3>Danza folclórica amazónica</h3><p class=\"ds-mosaico__inst\">con Laura Restrepo</p><p class=\"ds-mosaico__hor\">Lunes y miércoles, 4:00 – 6:00 p. m.</p><div class=\"ds-mosaico__acc\"><button class=\"ds-mini\">Inscribirme</button><a href=\"#\" class=\"ds-flecha\">Ver ficha</a></div></article>",
+      "css": ".ds-mosaico { font-family: var(--font); display: flex; flex-direction: column; padding: 40px 36px 34px; border-radius: 22px; background: var(--surface); color: var(--ink); transition: transform 420ms cubic-bezier(0.16,1,0.3,1), box-shadow 420ms cubic-bezier(0.16,1,0.3,1), background-color 300ms; } .ds-mosaico:hover { transform: translateY(-4px); background: #fff; box-shadow: 0 2px 6px rgba(29,29,31,0.04), 0 14px 32px -12px rgba(29,29,31,0.18); } .ds-mosaico h3 { margin: 30px 0 0; font-size: 34px; line-height: 1.12; font-weight: 600; letter-spacing: -0.03em; } .ds-mosaico__inst { margin: 6px 0 0; font-size: 17px; color: var(--ink-2); } .ds-mosaico__hor { margin: 16px 0 0; font-size: 15px; color: var(--ink-2); } .ds-mosaico__acc { display: flex; align-items: center; gap: 20px; padding-top: 26px; } .ds-mini { font: inherit; font-size: 15px; font-weight: 500; min-height: 34px; padding: 0 16px; border: 0; border-radius: 980px; background: var(--accent); color: #fff; cursor: pointer; } .ds-mini:hover { background: var(--accent-strong); } .ds-flecha { color: var(--accent); text-decoration: none; font-size: 17px; } .ds-flecha::after { content: '\\203A'; margin-left: 2px; } .ds-semana { list-style: none; display: flex; gap: 4px; margin: 0; padding: 0; } .ds-semana li { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 7px; font-size: 12px; font-weight: 600; color: var(--muted); box-shadow: inset 0 0 0 1px var(--hairline); } .ds-semana li.is-activo { color: #fff; background: var(--accent); box-shadow: none; }"
+    },
+    {
+      "name": "Dark Summary Tile",
+      "kind": "card",
+      "refersTo": "tile-dark",
+      "description": "The single graphite block: the workshop chosen in the form, with the large week strip in Bright Mint.",
+      "html": "<aside class=\"ds-resumen\"><h3>Yoga y respiración</h3><p>con Natalia Bermeo</p><ul class=\"ds-semana-g\"><li>Lun</li><li>Mar</li><li>Mié</li><li>Jue</li><li>Vie</li><li class=\"is-activo\">Sáb</li><li>Dom</li></ul><p class=\"ds-resumen__hor\">Sábado, 8:00 – 10:00 a. m.</p></aside>",
+      "css": ".ds-resumen { font-family: var(--font); padding: 36px 32px; border-radius: 22px; background: var(--ink); color: #f5f5f7; } .ds-resumen h3 { margin: 0; font-size: 34px; line-height: 1.08; font-weight: 600; letter-spacing: -0.035em; } .ds-resumen p { margin: 10px 0 0; color: #a1a1a6; } .ds-resumen .ds-resumen__hor { color: #f5f5f7; } .ds-semana-g { list-style: none; display: flex; gap: 6px; margin: 36px 0 8px; padding: 0; } .ds-semana-g li { flex: 1; display: grid; place-items: center; height: 52px; border-radius: 12px; font-size: 13px; font-weight: 600; color: #a1a1a6; box-shadow: inset 0 0 0 1px #424245; } .ds-semana-g li.is-activo { color: #0b2a1f; background: #4fd1a1; box-shadow: none; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "La vitrina del taller",
+    "overview": "Each workshop is presented the way a product store presents a product: a large, tightly tracked headline, a short line of context, one green action, and a lot of quiet space around it. The page is a single, calm, near-white column. Grey blocks hold content, a single dark block marks the moment of choice, and everything you can act on is green. The look is formal and finished, never a grey admin panel with tables showing from the first pixel.\n\nDensity is low at the top and rises only where the task needs it. The hero and catalogue breathe; the form and the live list of registrations get tighter, with white panels ringed by a hairline. Motion is part of the finish: headlines arrive blurred and settle, tiles rise in a short stagger, and the days of the week light up one after another. Under reduced motion all of it collapses to instant.\n\nThe reference is the structure and finish of Apple's site, without its brand: no Apple marks, and no official university marks. The product is labelled as an unofficial academic project in the footer at all times.",
+    "keyCharacteristics": [
+      "Near-white canvas (#fbfbfd) with flat grey tiles (#f5f5f7); one dark tile per page.",
+      "One accent, forest green, used for every action and every \"on\" state.",
+      "Hanken Grotesk at every level, with negative tracking that tightens as size grows.",
+      "Pill buttons, \"›\" text links, 22px tile corners.",
+      "Depth appears on hover and selection, never at rest.",
+      "The week drawn as seven day cells is the recurring signature."
+    ],
+    "rules": [
+      { "name": "The Green Means Go Rule", "body": "The accent is reserved for things you can act on and things that are on. Never use it for decoration, headings or illustration.", "section": "colors" },
+      { "name": "The One Dark Tile Rule", "body": "Graphite as a background appears once per page: the summary of the selected workshop. That contrast marks the moment of decision. A second dark block takes that away.", "section": "colors" },
+      { "name": "The Tighter-As-Larger Rule", "body": "Tracking goes from -0.011em in body text to -0.04em at display size. Never use positive tracking or uppercase labels.", "section": "typography" },
+      { "name": "The Two-Tone Headline Rule", "body": "Section titles state the noun in ink and the benefit in muted grey within one heading. This replaces any kicker or eyebrow above the title.", "section": "typography" },
+      { "name": "The Tabular Count Rule", "body": "Counts, phone numbers and dates use `font-variant-numeric: tabular-nums`.", "section": "typography" },
+      { "name": "The Lift On Intent Rule", "body": "Shadows answer a hover or a selection. Nothing casts a shadow at rest.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do pair every primary pill button with a green \"›\" arrow link for the secondary path.",
+      "Do write section titles as two tones, a noun in ink and a benefit in muted, at headline size.",
+      "Do keep tiles flat in Tile Grey (#f5f5f7) and give them white plus the Lift shadow only on hover or selection.",
+      "Do use the expo-out curve `cubic-bezier(0.16, 1, 0.3, 1)` for entrances and state changes, and let headlines settle from a blur.",
+      "Do honour `prefers-reduced-motion` by collapsing every animation and transition to instant.",
+      "Do show only data from Firestore and the current date. Use skeletons while loading."
+    ],
+    "donts": [
+      "Don't introduce a second accent colour or a second typeface.",
+      "Don't put kickers or eyebrow labels above titles. The two-tone headline does that job.",
+      "Don't use gradient text, glass cards, or the big-number-with-label metric template.",
+      "Don't use official university or Apple marks. Names appear as text only.",
+      "Don't add a second dark tile, or shadows on resting surfaces.",
+      "Don't use uppercase or positively tracked labels."
+    ]
+  }
+}
